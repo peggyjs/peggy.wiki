@@ -4,4 +4,6 @@ Projects that are built using PEG.js.
 
 * [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — Rewrite the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility.
 
+* [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs) - protobuf parser in peg.js, all official tests are passed.
+
 Feel free to add your own project here. 
