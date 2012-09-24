@@ -1,7 +1,7 @@
-Welcome to the PEG.js wiki, here you can
+Welcome to the PEG.js comunity wiki! You can find useful content here:
 
-* extend the functionality of PEG.js: [Plugins](https://github.com/dmajda/pegjs/wiki/Plugins)
-* find out who uses pegjs: [Projects using PEG.js](https://github.com/dmajda/pegjs/wiki/Projects-Using-PEG.js)
-* find out about [Editor Extensions](https://github.com/dmajda/pegjs/wiki/Editor-Extensions) for PEG.js
+  * [Plugins](https://github.com/dmajda/pegjs/wiki/Plugins) — plugins that extend or modify PEG.js features
+  * [Editor extensions](https://github.com/dmajda/pegjs/wiki/Editor-Extensions) — extensions for editors/IDEs that help with authoring PEG.js parsers
+  * [Projects using PEG.js](https://github.com/dmajda/pegjs/wiki/Projects-Using-PEG.js) — projects that are built using PEG.js.
 
-or contribute something you want to share.
+Have something to share with other PEG.js users? Add it to an appropriate page or create a new one.
