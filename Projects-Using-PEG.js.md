@@ -6,4 +6,6 @@ Projects that are built using PEG.js.
 
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs) - protobuf parser in peg.js, all official tests are passed.
 
+* [ist.js](http://njoyard.github.com/ist) - templating library with a syntax close to CSS selectors
+
 Feel free to add your own project here. 
