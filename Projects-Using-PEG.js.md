@@ -1,4 +1,4 @@
-Projects that are built using PEG.js.
+This is a list of known projects built using PEG.js. Feel free to extend it.
 
 * [Rhizome](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 
@@ -7,5 +7,3 @@ Projects that are built using PEG.js.
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs) - protobuf parser in peg.js, all official tests are passed.
 
 * [ist.js](http://njoyard.github.com/ist) - templating library with a syntax close to CSS selectors
-
-Feel free to add your own project here. 
