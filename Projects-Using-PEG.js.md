@@ -1,9 +1,31 @@
 This is a list of known projects built using PEG.js. Feel free to extend it.
 
-* [Rhizome](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
-
-* [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — Rewrite the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility.
-
-* [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs) - protobuf parser in peg.js, all official tests are passed.
-
-* [ist.js](http://njoyard.github.com/ist) - templating library with a syntax close to CSS selectors
+* [Alloy](https://github.com/appcelerator/alloy) — new application framework by [Appcelerator](http://www.appcelerator.com) for [Titanium](http://www.appcelerator.com/platform)
+* [Apiary Blueprint Parser](https://github.com/apiaryio/blueprint-parser) — JavaScript parser of Apiary API blueprints
+* [Bluemold](https://github.com/jweir/Bluemold) — JavaScript template engine based on jQuery Template syntax
+* [Catharsis](https://github.com/hegemonic/catharsis) — JavaScript parser for Google Closure Compiler [type expressions](https://developers.google.com/closure/compiler/docs/js-for-compiler#types)
+* [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility
+* [Concrete freetext editor](https://github.com/mstefaniuk/Concrete-Freetext) — DSL editor with code completion in Javascript
+* [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
+* [grow.js](http://bit155.com/projects/grow/) — basic JavaScript L-system implementation
+* [Isla.js](https://github.com/maryrosecook/islajs) — JavaScript port of Isla, a programming language for young children
+* [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
+* [itemizr.js](https://github.com/platzhaltr/itemizr.js) — JavaScript library to parse line items on receipts in a natural way
+* [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
+* [Jtalk](http://nicolaspetton.github.com/jtalk/) —  implementation of the Smalltalk language that runs on top of the JavaScript runtime
+* [lisp.js](https://github.com/devijvers/lisp.js) — Lisp for node.js
+* [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
+* [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
+* [Nathan's University](http://nathansuniversity.com/) — online course where you will learn how to use the principles of programming language design to implement your own working programming language in JavaScript
+* [NCONC](https://github.com/patrickdlogan/nconc) — implementation of Scheme (a dialect of Lisp) written in JavaScript
+* [pegram](https://github.com/robinouu/pegram) — attempt to develop human phrase recognitions using PEG grammar knowledge bases
+* [Pitchography](http://2011.nodeknockout.com/teams/kibu) — easy to use presentation making tool, which outputs stunning, high quality motion typography-style presentations in a blink of an eye
+* [procstreams](https://github.com/polotek/procstreams/tree/cmd-parser) — module to facilitate shell scripting in node
+* [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs/) — protobuf parser in PEG.js
+* [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
+* [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
+* [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
+* [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
+* [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
+* [tweeeeeeeeeet](https://github.com/lucaminudel/tweeeeeeeeeet) — tweet shortener
+* [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
