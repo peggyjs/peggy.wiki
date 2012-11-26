@@ -7,6 +7,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility
 * [Concrete freetext editor](https://github.com/mstefaniuk/Concrete-Freetext) — DSL editor with code completion in Javascript
 * [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
+* [FRISCjs](http://ivanzuzak.info/FRISCjs/main.html) — RISC processor simulator in JavaScript.
 * [grow.js](http://bit155.com/projects/grow/) — basic JavaScript L-system implementation
 * [Isla.js](https://github.com/maryrosecook/islajs) — JavaScript port of Isla, a programming language for young children
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
