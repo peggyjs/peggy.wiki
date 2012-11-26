@@ -1,6 +1,4 @@
-Extensions for editors/IDEs that help with authoring PEG.js parsers.
+This is a list of extensions for editors/IDEs that help with authoring PEG.js parsers. Feel free to extend it if you know about more.
 
 * [Syntax highlighting for vim](https://github.com/alunny/pegjs-vim)
 * [TextMate/Sublime Text 2 bundle](https://github.com/alexstrat/PEGjs.tmbundle)
-
-Feel free to add your own extensions here.
