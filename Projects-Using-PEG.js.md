@@ -32,3 +32,4 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
 * [tweeeeeeeeeet](https://github.com/lucaminudel/tweeeeeeeeeet) — tweet shortener
 * [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
+* [SIP grammar parser](https://github.com/versatica/JsSIP/tree/master/src/grammar) — [JsSIP](http://jssip.net) JavaScript SIP library grammar parser ([RFC 3261](http://tools.ietf.org/html/rfc3261))
