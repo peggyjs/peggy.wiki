@@ -19,6 +19,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
 * [Nathan's University](http://nathansuniversity.com/) — online course where you will learn how to use the principles of programming language design to implement your own working programming language in JavaScript
 * [NCONC](https://github.com/patrickdlogan/nconc) — implementation of Scheme (a dialect of Lisp) written in JavaScript
+* [odata-parser](https://github.com/qraftlabs/node-odata-parser) — OData query string parser for node.js based on PEG.js
 * [pegram](https://github.com/robinouu/pegram) — attempt to develop human phrase recognitions using PEG grammar knowledge bases
 * [Pitchography](http://2011.nodeknockout.com/teams/kibu) — easy to use presentation making tool, which outputs stunning, high quality motion typography-style presentations in a blink of an eye
 * [procstreams](https://github.com/polotek/procstreams/tree/cmd-parser) — module to facilitate shell scripting in node
