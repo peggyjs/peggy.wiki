@@ -1,4 +1,4 @@
-This is a list of known projects built using PEG.js. Feel free to extend it if you know about more.
+This is a list of known projects built using PEG.js. Feel free to extend it if you know about more (just keep the list sorted alphabetically).
 
 * [Alloy](https://github.com/appcelerator/alloy) — new application framework by [Appcelerator](http://www.appcelerator.com) for [Titanium](http://www.appcelerator.com/platform)
 * [Apiary Blueprint Parser](https://github.com/apiaryio/blueprint-parser) — JavaScript parser of Apiary API blueprints
