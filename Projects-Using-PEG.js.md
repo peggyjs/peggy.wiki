@@ -13,6 +13,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
 * [itemizr.js](https://github.com/platzhaltr/itemizr.js) — JavaScript library to parse line items on receipts in a natural way
 * [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
+* [JsSIP](http://jssip.net) — the JavaScript SIP library
 * [Jtalk](http://nicolaspetton.github.com/jtalk/) —  implementation of the Smalltalk language that runs on top of the JavaScript runtime
 * [lisp.js](https://github.com/devijvers/lisp.js) — Lisp for node.js
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
@@ -27,7 +28,6 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
-* [SIP grammar parser](https://github.com/versatica/JsSIP/tree/master/src/grammar) — [JsSIP](http://jssip.net) JavaScript SIP library grammar parser ([RFC 3261](http://tools.ietf.org/html/rfc3261))
 * [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
 * [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
