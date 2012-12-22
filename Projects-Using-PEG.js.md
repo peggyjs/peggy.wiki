@@ -6,6 +6,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Catharsis](https://github.com/hegemonic/catharsis) — JavaScript parser for Google Closure Compiler [type expressions](https://developers.google.com/closure/compiler/docs/js-for-compiler#types)
 * [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility
 * [Concrete freetext editor](https://github.com/mstefaniuk/Concrete-Freetext) — DSL editor with code completion in Javascript
+* [dagre](https://github.com/cpettitt/dagre) — JavaScript library that makes it easy to lay out directed graphs on the client-side
 * [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
 * [FRISCjs](http://ivanzuzak.info/FRISCjs/main.html) — RISC processor simulator in JavaScript
 * [grow.js](http://bit155.com/projects/grow/) — basic JavaScript L-system implementation
