@@ -1,6 +1,7 @@
 This is a list of known projects built using PEG.js. Feel free to extend it if you know about more (just keep the list sorted alphabetically).
 
 * [Alloy](https://github.com/appcelerator/alloy) — new application framework by [Appcelerator](http://www.appcelerator.com) for [Titanium](http://www.appcelerator.com/platform)
+* [api-shotgun](https://github.com/roman-neuhauser/api-shotgun) — shotgun testing tool for web APIs
 * [Apiary Blueprint Parser](https://github.com/apiaryio/blueprint-parser) — JavaScript parser of Apiary API blueprints
 * [Blade](https://github.com/bminer/node-blade) — HTML Template Compiler, inspired by Jade & Haml
 * [Bluemold](https://github.com/jweir/Bluemold) — JavaScript template engine based on jQuery Template syntax
