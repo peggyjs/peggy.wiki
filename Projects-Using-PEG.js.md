@@ -12,7 +12,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
 * [god.js](https://github.com/nasser/god.js) — New Gods Through Computer Science for Art Hack Day 2013
-* [grow.js](http://bit155.com/projects/grow/) — basic JavaScript L-system implementation
+* [grow.js](https://github.com/mnmldave/grow) — basic JavaScript L-system implementation
 * [Isla](http://islalanguage.org/) — programming language for young children
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
 * [itemizr.js](https://github.com/platzhaltr/itemizr.js) — JavaScript library to parse line items on receipts in a natural way
