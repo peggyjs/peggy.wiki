@@ -22,7 +22,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [lisp.js](https://github.com/devijvers/lisp.js) — Lisp for node.js
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
-* [mquery](https://github.com/windyrobin/mquery) — multi SQL query interface for hybrid data sources
+* [nQuery](https://github.com/alibaba/nquery) — Generic SQL engine for Web and Big-data
 * [Nathan's University](http://nathansuniversity.com/) — online course where you will learn how to use the principles of programming language design to implement your own working programming language in JavaScript
 * [NCONC](https://github.com/patrickdlogan/nconc) — implementation of Scheme (a dialect of Lisp) written in JavaScript
 * [odata-parser](https://github.com/qraftlabs/node-odata-parser) — OData query string parser for node.js based on PEG.js
