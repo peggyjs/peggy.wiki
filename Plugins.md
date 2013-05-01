@@ -2,3 +2,4 @@ This is a list of plugins that extend or modify PEG.js features. Feel free to ex
 
 * [pegco](https://npmjs.org/package/pegco) — wrapper for PEG.js to write the code in Coco
 * [PEGjs Coffee Plugin](https://github.com/Dignifiedquire/pegjs-coffee-plugin) — use CoffeeScript in actions
+* [pegcoffee](https://github.com/ttilley/pegcoffee) - CoffeeScript plugin for the post-0.7 plugin API
