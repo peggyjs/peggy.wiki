@@ -22,6 +22,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
 * [JsSIP](http://jssip.net) — the JavaScript SIP library
 * [Jtalk](http://nicolaspetton.github.com/jtalk/) —  implementation of the Smalltalk language that runs on top of the JavaScript runtime
+* [L7](https://github.com/wombleton/L7) — simple HL7 query language
 * [lisp.js](https://github.com/devijvers/lisp.js) — Lisp for node.js
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
