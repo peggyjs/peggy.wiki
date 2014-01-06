@@ -1,4 +1,4 @@
-Pointers to grammars which you may find useful for your own projects. Feel free to extend the list if you know about more.
+Pointers to grammars you may find useful for your own projects. Feel free to extend the list if you know about more.
 
 ## core-pegjs
 
