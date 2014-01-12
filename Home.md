@@ -1,4 +1,4 @@
-Welcome to the PEG.js comunity wiki! You can find useful content here:
+Welcome to the PEG.js community wiki! You can find useful content here:
 
   * [Tools](https://github.com/dmajda/pegjs/wiki/Tools) — tools that make work with PEG.js easier
   * [Plugins](https://github.com/dmajda/pegjs/wiki/Plugins) — plugins that extend or modify PEG.js features
