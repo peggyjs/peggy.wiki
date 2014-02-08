@@ -20,7 +20,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
 * [itemizr.js](https://github.com/platzhaltr/itemizr.js) — JavaScript library to parse line items on receipts in a natural way
 * [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
-* [jsonic][https://github.com/rjrodger/jsonic] - a JSON parser that isn't strict
+* [jsonic](https://github.com/rjrodger/jsonic) - a JSON parser that isn't strict
 * [JsSIP](http://jssip.net) — the JavaScript SIP library
 * [Jtalk](http://nicolaspetton.github.com/jtalk/) —  implementation of the Smalltalk language that runs on top of the JavaScript runtime
 * [L7](https://github.com/wombleton/L7) — simple HL7 query language
