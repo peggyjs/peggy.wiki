@@ -20,6 +20,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
 * [itemizr.js](https://github.com/platzhaltr/itemizr.js) — JavaScript library to parse line items on receipts in a natural way
 * [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
+* [jsonic][https://github.com/rjrodger/jsonic] - a JSON parser that isn't strict
 * [JsSIP](http://jssip.net) — the JavaScript SIP library
 * [Jtalk](http://nicolaspetton.github.com/jtalk/) —  implementation of the Smalltalk language that runs on top of the JavaScript runtime
 * [L7](https://github.com/wombleton/L7) — simple HL7 query language
@@ -38,6 +39,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
+* [Seneca](https://github.com/rjrodger/seneca) - A micro-services framework for Node.js
 * [SIML](https://github.com/padolsey/SIML) — Simplified Markup Language, a conceptual hybrid strongly inspired by the simplicity of CSS selectors and SASS-style nesting
 * [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
