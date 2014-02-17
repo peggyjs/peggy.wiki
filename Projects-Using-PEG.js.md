@@ -42,6 +42,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Seneca](http://senecajs.org) - A micro-services framework for Node.js
 * [SIML](https://github.com/padolsey/SIML) — Simplified Markup Language, a conceptual hybrid strongly inspired by the simplicity of CSS selectors and SASS-style nesting
 * [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
+* [sqljs](https://github.com/langpavel/node-sqljs) — SQL DDL very tolerant parser (for Node and browser)
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
 * [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
 * [Tumble](https://github.com/elfsternberg/tumble) — generalized, hyper-simple templating engine
