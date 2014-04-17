@@ -27,6 +27,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [L7](https://github.com/wombleton/L7) — simple HL7 query language
 * [lisp.js](https://github.com/devijvers/lisp.js) — Lisp for node.js
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
+* [meg.js](https://github.com/sebald/meg) — parsing expression parser for HTML and Markdown
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
 * [mscgen_js](https://github.com/sverweij/mscgen_js/) — turns [mscgen](http://www.mcternan.me.uk/mscgen/)  chart descriptions into sequence charts 
 * [nQuery](https://github.com/alibaba/nquery) — Generic SQL engine for Web and Big-data
