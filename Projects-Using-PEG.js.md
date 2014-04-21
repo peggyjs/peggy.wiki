@@ -30,6 +30,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [meg.js](https://github.com/sebald/meg) — parsing expression parser for HTML and Markdown
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
 * [mscgen_js](https://github.com/sverweij/mscgen_js/) — turns [mscgen](http://www.mcternan.me.uk/mscgen/)  chart descriptions into sequence charts 
+* [nodeMirror](https://github.com/soliton4/nodeMirror) — browser-based IDE with PEG.js support
 * [nQuery](https://github.com/alibaba/nquery) — Generic SQL engine for Web and Big-data
 * [Nathan's University](http://nathansuniversity.com/) — online course where you will learn how to use the principles of programming language design to implement your own working programming language in JavaScript
 * [NCONC](https://github.com/patrickdlogan/nconc) — implementation of Scheme (a dialect of Lisp) written in JavaScript
