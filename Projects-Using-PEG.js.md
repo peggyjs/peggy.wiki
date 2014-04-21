@@ -38,6 +38,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [pegram](https://github.com/robinouu/pegram) — attempt to develop human phrase recognitions using PEG grammar knowledge bases
 * [Pitchography](http://2011.nodeknockout.com/teams/kibu) — easy to use presentation making tool, which outputs stunning, high quality motion typography-style presentations in a blink of an eye
 * [procstreams](https://github.com/polotek/procstreams/tree/cmd-parser) — module to facilitate shell scripting in node
+* [promiseLand](http://www.promise-land.org/) — very promising language
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs/) — protobuf parser in PEG.js
 * [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
