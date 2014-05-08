@@ -54,3 +54,4 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
 * [XJade](https://github.com/dorny/xjade) — HTML DOM templating engine
 * [XPathJS](https://github.com/andrejpavlovic/xpathjs) — pure JavaScript implementation of [XPath 1.0](http://www.w3.org/TR/xpath/) and [DOM Level 3 XPath](http://www.w3.org/TR/DOM-Level-3-XPath/) specifications
+* [Zotero: Better Bib(La)Tex](https://github.com/ReichenHack/zotero-better-bibtex/) — extension that aims to make Zotero effective for LaTeX holdouts
