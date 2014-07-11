@@ -13,6 +13,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [dagre](https://github.com/cpettitt/dagre) — JavaScript library that makes it easy to lay out directed graphs on the client-side
 * [DefinitionHeadder parser](https://github.com/vvakame/definition-header-parser) — parser of TypeScript definition headers
 * [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
+* [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
 * [god.js](https://github.com/nasser/god.js) — New Gods Through Computer Science for Art Hack Day 2013
 * [grow.js](https://github.com/mnmldave/grow) — basic JavaScript L-system implementation
