@@ -49,6 +49,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 * [Seneca](http://senecajs.org/) — micro-services toolkit for Node.js
 * [SIML](https://github.com/padolsey/SIML) — Simplified Markup Language, a conceptual hybrid strongly inspired by the simplicity of CSS selectors and SASS-style nesting
+* [Spider](http://spiderlang.org/) — programming language that compiles to JavaScript
 * [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
 * [sqljs](https://github.com/langpavel/node-sqljs) — very tolerant SQL parser (for Node and browser)
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
