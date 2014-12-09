@@ -44,7 +44,9 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [procstreams](https://github.com/polotek/procstreams/tree/cmd-parser) — module to facilitate shell scripting in node
 * [promiseLand](http://www.promise-land.org/) — very promising language
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs/) — protobuf parser in PEG.js
-* [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
+* [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming 
+* [Radium](https://github.com/RadiumLang/radium) - simple programming language that compiles to javascript
+HTTP APIs
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 * [Seneca](http://senecajs.org/) — micro-services toolkit for Node.js
