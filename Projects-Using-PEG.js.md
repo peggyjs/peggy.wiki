@@ -32,7 +32,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
 * [meg.js](https://github.com/sebald/meg) — parsing expression parser for HTML and Markdown
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
-* [mitmproxy](https://github.com/mitmproxy/mitmproxy) — A HTTP/S man-in-the-middle proxy
+* [mitmproxy](https://github.com/mitmproxy/mitmproxy) — interactive, SSL-capable man-in-the-middle proxy for HTTP with a console interface
 * [mscgen_js](https://github.com/sverweij/mscgen_js/) — turns [mscgen](http://www.mcternan.me.uk/mscgen/)  chart descriptions into sequence charts 
 * [nodeMirror](https://github.com/soliton4/nodeMirror) — browser-based IDE with PEG.js support
 * [nQuery](https://github.com/alibaba/nquery) — Generic SQL engine for Web and Big-data
@@ -45,9 +45,8 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [procstreams](https://github.com/polotek/procstreams/tree/cmd-parser) — module to facilitate shell scripting in node
 * [promiseLand](http://www.promise-land.org/) — very promising language
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs/) — protobuf parser in PEG.js
-* [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming 
-* [Radium](https://github.com/RadiumLang/radium) - simple programming language that compiles to javascript
-HTTP APIs
+* [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
+* [Radium](https://github.com/RadiumLang/radium) - smooth programming language that compiles to pretty JavaScript
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 * [Seneca](http://senecajs.org/) — micro-services toolkit for Node.js
