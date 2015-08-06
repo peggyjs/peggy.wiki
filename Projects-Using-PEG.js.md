@@ -46,7 +46,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [promiseLand](http://www.promise-land.org/) — very promising language
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs/) — protobuf parser in PEG.js
 * [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
-* [Radium](https://github.com/RadiumLang/radium) - smooth programming language that compiles to pretty JavaScript
+* [Radium](https://github.com/RadiumLang/radium) — smooth programming language that compiles to pretty JavaScript
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 * [Seneca](http://senecajs.org/) — micro-services toolkit for Node.js
@@ -59,7 +59,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [Tumble](https://github.com/elfsternberg/tumble) — generalized, hyper-simple templating engine
 * [tweeeeeeeeeet](https://github.com/lucaminudel/tweeeeeeeeeet) — tweet shortener
 * [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
-* [uson](https://github.com/burningtree/uson) (μson) - a shorthand for JSON
+* [uson](https://github.com/burningtree/uson) (μson) — a shorthand for JSON
 * [Walnut](https://thewalnut.io/) — a place for creating virtual environments and programs to visually experiment with your algorithms
 * [WeberLogicJS](https://github.com/cameronbwhite/WeberLogicJS) — JavaScript formal logic parser
 * [XJade](https://github.com/dorny/xjade) — HTML DOM templating engine
