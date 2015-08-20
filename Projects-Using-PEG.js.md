@@ -5,6 +5,7 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 * [api-shotgun](https://github.com/roman-neuhauser/api-shotgun) — shotgun testing tool for web APIs
 * [Apiary Blueprint Parser](https://github.com/apiaryio/blueprint-parser) — JavaScript parser of Apiary API blueprints
 * [Blade](https://github.com/bminer/node-blade) — HTML Template Compiler, inspired by Jade & Haml
+* [Blend4Web](https://www.blend4web.com/en/) — tool for interactive 3D visualization on the internet
 * [Bluemold](https://github.com/jweir/Bluemold) — JavaScript template engine based on jQuery Template syntax
 * [Catharsis](https://github.com/hegemonic/catharsis) — JavaScript parser for Google Closure Compiler [type expressions](https://developers.google.com/closure/compiler/docs/js-for-compiler#types)
 * [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility
