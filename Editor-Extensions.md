@@ -4,3 +4,4 @@ This is a list of extensions for editors/IDEs that help with authoring PEG.js pa
 * [Syntax highlighting for vim](https://github.com/alunny/pegjs-vim)
 * [TextMate/Sublime Text 2 bundle](https://github.com/alexstrat/PEGjs.tmbundle)
 * [Another TextMate/Sublime Text 2 bundle](https://github.com/telyn/Sublime-PEGjs)
+* [Ace Editor PEG.js mode](https://github.com/kwesibrunee/ace) Demo(http://www.cablemo.net/pegjsaceeditor/editor.html)
