@@ -1,5 +1,6 @@
 Welcome to the PEG.js community wiki! You can find useful content here:
 
+  * [Roadmap](https://github.com/dmajda/pegjs/wiki/Roadmap) — development roadmap
   * [Tools](https://github.com/dmajda/pegjs/wiki/Tools) — tools that make work with PEG.js easier
   * [Plugins](https://github.com/dmajda/pegjs/wiki/Plugins) — plugins that extend or modify PEG.js features
   * [Online environments](https://github.com/dmajda/pegjs/wiki/Online-Environments) — online environments that help with authoring PEG.js parsers or experimenting with languages
