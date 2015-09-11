@@ -16,21 +16,21 @@ Roadmap
   * Make `&...` and `!...` not return any value ([#66](https://github.com/pegjs/pegjs/issues/66))
   * Small CLI improvements ([#370](https://github.com/pegjs/pegjs/issues/370))
 
-[List of isues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.0)
+[List of issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.0)
 
 0.11.0 (“Performance”)
 ----------------------
 
 **Goal:** Improve PEG.js parser performance significantly.
 
-[List of isues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
+[List of issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
 
 1.0.0 (“Gold”)
 --------------
 
 **Goal:** Improve the documentation, create new website, release the first officially stable version of PEG.js. No new features.
 
-[List of isues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0)
+[List of issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0)
 
 1.1.0 (“Syntax Sugar”)
 ----------------------
