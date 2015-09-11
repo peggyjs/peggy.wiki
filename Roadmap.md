@@ -4,7 +4,7 @@ Roadmap
 0.10.0 (“Polish”)
 -----------------
 
-**Goal:** Polish things to 1.0.0 level (modulo performance and documentation).
+**Goal:** Polish things to the 1.0.0 level (modulo performance and documentation).
 
   * AMD support ([#362](https://github.com/pegjs/pegjs/issues/362))
   * Error reporting improvements
