@@ -1,5 +1,7 @@
 This is a list of known projects built using PEG.js. Feel free to extend it if you know about more (just keep the list sorted alphabetically).
 
+See also the list of [npm packages dependent on “pegjs”](https://www.npmjs.com/browse/depended/pegjs).
+
 * [Alloy](https://github.com/appcelerator/alloy) — new application framework by [Appcelerator](http://www.appcelerator.com) for [Titanium](http://www.appcelerator.com/platform)
 * [API PEGjs](https://github.com/andreineculau/api-pegjs) — collection of PEG parsers for HTTP, API and related syntaxes
 * [api-shotgun](https://github.com/roman-neuhauser/api-shotgun) — shotgun testing tool for web APIs
