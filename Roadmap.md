@@ -1,0 +1,38 @@
+Roadmap
+=======
+
+0.10.0 (“Polish”)
+-----------------
+
+**Goal:** Polish things to 1.0.0 level (modulo performance and documentation).
+
+  * AMD support ([#362](https://github.com/pegjs/pegjs/issues/362))
+  * Error reporting improvements
+    * Report duplicate rules as errors ([#318](https://github.com/pegjs/pegjs/issues/318))
+    * Report duplicate labels as errors ([#270](https://github.com/pegjs/pegjs/issues/270))
+    * Improve error messages ([#371](https://github.com/pegjs/pegjs/issues/371))
+    * Fix nonsensical syntactic predicate messages ([#194](https://github.com/pegjs/pegjs/issues/194))
+    * Rethink quoting in user-facing messages ([#127](https://github.com/pegjs/pegjs/issues/127))
+  * Make `&...` and `!...` not return any value ([#66](https://github.com/pegjs/pegjs/issues/66))
+  * Small CLI improvements ([#370](https://github.com/pegjs/pegjs/issues/370))
+
+[List of isues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.0)
+
+0.11.0 (“Performance”)
+----------------------
+
+**Goal:** Improve PEG.js parser performance significantly.
+
+[List of isues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
+
+1.0.0 (“Gold”)
+--------------
+
+**Goal:** Improve the documentation, create new website, release the first officially stable version of PEG.js. No new features.
+
+[List of isues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0)
+
+1.1.0 (“Syntax Sugar”)
+----------------------
+
+**Goal:** Add small features and grammar syntax that don’t break compatibility with 1.0.0.
