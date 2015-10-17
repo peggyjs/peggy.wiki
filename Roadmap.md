@@ -6,15 +6,15 @@ Roadmap
 
 **Goal:** Polish things to the 1.0.0 level (modulo performance and documentation).
 
-  * AMD support ([#362](https://github.com/pegjs/pegjs/issues/362))
-  * Error reporting improvements
-    * Report duplicate rules as errors ([#318](https://github.com/pegjs/pegjs/issues/318))
-    * Report duplicate labels as errors ([#270](https://github.com/pegjs/pegjs/issues/270))
-    * Improve error messages ([#371](https://github.com/pegjs/pegjs/issues/371))
-    * Fix nonsensical syntactic predicate messages ([#194](https://github.com/pegjs/pegjs/issues/194))
-    * Rethink quoting in user-facing messages ([#127](https://github.com/pegjs/pegjs/issues/127))
-  * Make `&...` and `!...` not return any value ([#66](https://github.com/pegjs/pegjs/issues/66))
-  * Small CLI improvements ([#370](https://github.com/pegjs/pegjs/issues/370))
+  * [ ] AMD support ([#362](https://github.com/pegjs/pegjs/issues/362))
+  * [ ] Error reporting improvements
+    * [ ] Report duplicate rules as errors ([#318](https://github.com/pegjs/pegjs/issues/318))
+    * [ ] Report duplicate labels as errors ([#270](https://github.com/pegjs/pegjs/issues/270))
+    * [ ] Improve error messages ([#371](https://github.com/pegjs/pegjs/issues/371))
+    * [ ] Fix nonsensical syntactic predicate messages ([#194](https://github.com/pegjs/pegjs/issues/194))
+    * [ ] Rethink quoting in user-facing messages ([#127](https://github.com/pegjs/pegjs/issues/127))
+  * [ ] Make `&...` and `!...` not return any value ([#66](https://github.com/pegjs/pegjs/issues/66))
+  * [ ] Small CLI improvements ([#370](https://github.com/pegjs/pegjs/issues/370))
 
 [List of issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.10.0)
 
