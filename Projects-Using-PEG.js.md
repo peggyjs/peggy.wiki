@@ -9,7 +9,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Blade](https://github.com/bminer/node-blade) — HTML Template Compiler, inspired by Jade & Haml
 * [Blend4Web](https://www.blend4web.com/en/) — tool for interactive 3D visualization on the internet
 * [Bluemold](https://github.com/jweir/Bluemold) — JavaScript template engine based on jQuery Template syntax
-* [Bolt](https://github.com/firebase/bolt) - Security rules language for the [Firebase](https://www.firebase.com) database.
+* [Bolt](https://github.com/firebase/bolt) - security rules language for the [Firebase](https://www.firebase.com) database
 * [Catharsis](https://github.com/hegemonic/catharsis) — JavaScript parser for Google Closure Compiler [type expressions](https://developers.google.com/closure/compiler/docs/js-for-compiler#types)
 * [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility
 * [Concrete freetext editor](https://github.com/mstefaniuk/Concrete-Freetext) — DSL editor with code completion in Javascript
