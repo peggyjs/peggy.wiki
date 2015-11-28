@@ -62,6 +62,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [sqljs](https://github.com/langpavel/node-sqljs) — very tolerant SQL parser (for Node and browser)
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
 * [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
+* [Translate Maker](https://github.com/CherrySoftware/translate-maker) - Universal translation library for Javascript with support for React, Angular and Ember
 * [Tumble](https://github.com/elfsternberg/tumble) — generalized, hyper-simple templating engine
 * [tweeeeeeeeeet](https://github.com/lucaminudel/tweeeeeeeeeet) — tweet shortener
 * [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
