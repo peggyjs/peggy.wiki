@@ -22,6 +22,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
 * [god.js](https://github.com/nasser/god.js) — New Gods Through Computer Science for Art Hack Day 2013
 * [grow.js](https://github.com/mnmldave/grow) — basic JavaScript L-system implementation
+* [html-tag-validator](https://github.com/codeschool/htmlTagValidator) — PEG.js implementation of HTML tag validator
 * [inertia](https://github.com/honza/inertia) — LISP to Javascript compiler
 * [Isla](http://islalanguage.org/) — programming language for young children
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
@@ -59,6 +60,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [SIML](https://github.com/padolsey/SIML) — Simplified Markup Language, a conceptual hybrid strongly inspired by the simplicity of CSS selectors and SASS-style nesting
 * [Spider](http://spiderlang.org/) — programming language that compiles to JavaScript
 * [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
+* [sqlite-parser](https://github.com/codeschool/sqlite-parser) — JavaScript implentation of SQLite 3 query parser
 * [sqljs](https://github.com/langpavel/node-sqljs) — very tolerant SQL parser (for Node and browser)
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
 * [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
