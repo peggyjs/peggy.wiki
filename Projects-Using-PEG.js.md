@@ -73,4 +73,5 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [WeberLogicJS](https://github.com/cameronbwhite/WeberLogicJS) — JavaScript formal logic parser
 * [XJade](https://github.com/dorny/xjade) — HTML DOM templating engine
 * [XPathJS](https://github.com/andrejpavlovic/xpathjs) — pure JavaScript implementation of [XPath 1.0](http://www.w3.org/TR/xpath/) and [DOM Level 3 XPath](http://www.w3.org/TR/DOM-Level-3-XPath/) specifications
+* [zonefile-pegjs](https://github.com/tableflip/zonefile-pegjs) — PEG.js grammar for parsing zonefile DNS configuration to JSON
 * [Zotero: Better Bib(La)Tex](https://github.com/ReichenHack/zotero-better-bibtex/) — extension that aims to make Zotero effective for LaTeX holdouts
