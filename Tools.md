@@ -4,3 +4,4 @@ This is a list of tools that make work with PEG.js easier. Feel free to extend i
 * [PEG.js Require Extension](https://github.com/dbalcomb/pegjs-require) — extension that enables PEG.js grammars to be loaded via `require`
 * [pegjs-each-code](https://github.com/lydell/pegjs-each-code) — iterate over every node of the AST of a PEG.js grammar that has a `code` property (to be used by plugins, to implement linters or compile-to-js languages support)
 * [pegjs-each-node](https://github.com/lydell/pegjs-each-node) — iterate over every node of the AST of a PEG.js grammar (to be used by plugins)
+* [pegjs-strip](https://github.com/lydell/pegjs-each-node) — utility for removing Javascript code fragments from the specified PEG.js grammar file
