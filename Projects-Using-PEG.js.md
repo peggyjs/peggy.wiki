@@ -45,6 +45,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Nathan's University](http://nathansuniversity.com/) — online course where you will learn how to use the principles of programming language design to implement your own working programming language in JavaScript
 * [NCONC](https://github.com/patrickdlogan/nconc) — implementation of Scheme (a dialect of Lisp) written in JavaScript
 * [nrql-parser](https://github.com/henridf/nrql-parser) - parser for NRQL (New Relic Insights' Query Language)
+* [Objc2Swift.js](http://okaxaki.github.io/objc2swift/) - Objective-C to Swift converter written in Javascript
 * [odata-parser](https://github.com/qraftlabs/node-odata-parser) — OData query string parser for node.js based on PEG.js
 * [Parsoid](https://www.mediawiki.org/wiki/Parsoid) — converts back and forth between wikitext and HTML/XML DOM with RDFa.
 * [pegram](https://github.com/robinouu/pegram) — attempt to develop human phrase recognitions using PEG grammar knowledge bases
