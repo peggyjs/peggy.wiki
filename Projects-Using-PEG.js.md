@@ -9,7 +9,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Blade](https://github.com/bminer/node-blade) — HTML Template Compiler, inspired by Jade & Haml
 * [Blend4Web](https://www.blend4web.com/en/) — tool for interactive 3D visualization on the internet
 * [Bluemold](https://github.com/jweir/Bluemold) — JavaScript template engine based on jQuery Template syntax
-* [Bolt](https://github.com/firebase/bolt) - security rules language for the [Firebase](https://www.firebase.com) database
+* [Bolt](https://github.com/firebase/bolt) — security rules language for the [Firebase](https://www.firebase.com) database
 * [Catharsis](https://github.com/hegemonic/catharsis) — JavaScript parser for Google Closure Compiler [type expressions](https://developers.google.com/closure/compiler/docs/js-for-compiler#types)
 * [CoffeeScriptRedux](https://github.com/michaelficarra/CoffeeScriptRedux) — rewrite of the CoffeeScript compiler with proper compiler design principles and a focus on robustness and versatility
 * [Concrete freetext editor](https://github.com/mstefaniuk/Concrete-Freetext) — DSL editor with code completion in Javascript
@@ -18,7 +18,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [DefinitionHeadder parser](https://github.com/vvakame/definition-header-parser) — parser of TypeScript definition headers
 * [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
 * [emoji-lang](https://github.com/cameronhunter/emoji-lang) — parse emoji from strings
-* [ESQuery](https://github.com/jrfeenst/esquery) - CSS selector based querying of javascript ASTs
+* [ESQuery](https://github.com/jrfeenst/esquery) — CSS selector based querying of javascript ASTs
 * [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
 * [god.js](https://github.com/nasser/god.js) — New Gods Through Computer Science for Art Hack Day 2013
@@ -45,8 +45,8 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [nQuery](https://github.com/alibaba/nquery) — Generic SQL engine for Web and Big-data
 * [Nathan's University](http://nathansuniversity.com/) — online course where you will learn how to use the principles of programming language design to implement your own working programming language in JavaScript
 * [NCONC](https://github.com/patrickdlogan/nconc) — implementation of Scheme (a dialect of Lisp) written in JavaScript
-* [nrql-parser](https://github.com/henridf/nrql-parser) - parser for NRQL (New Relic Insights' Query Language)
-* [Objc2Swift.js](http://okaxaki.github.io/objc2swift/) - Objective-C to Swift converter written in Javascript
+* [nrql-parser](https://github.com/henridf/nrql-parser) — parser for NRQL (New Relic Insights' Query Language)
+* [Objc2Swift.js](http://okaxaki.github.io/objc2swift/) — Objective-C to Swift converter written in Javascript
 * [odata-parser](https://github.com/qraftlabs/node-odata-parser) — OData query string parser for node.js based on PEG.js
 * [Parsoid](https://www.mediawiki.org/wiki/Parsoid) — converts back and forth between wikitext and HTML/XML DOM with RDFa.
 * [pegram](https://github.com/robinouu/pegram) — attempt to develop human phrase recognitions using PEG grammar knowledge bases
@@ -66,7 +66,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [sqljs](https://github.com/langpavel/node-sqljs) — very tolerant SQL parser (for Node and browser)
 * [texts.js](https://github.com/sheremetyev/texts.js) — JavaScript library (for Node and for browser) that implements conversion between various “rich” text formats
 * [ToyLang](http://divergentcoder.com/ToyLang/) — simple toy language interpreted in JavaScript
-* [Translate Maker](https://github.com/CherrySoftware/translate-maker) - universal translation library for Javascript with support for React, Angular and Ember
+* [Translate Maker](https://github.com/CherrySoftware/translate-maker) — universal translation library for Javascript with support for React, Angular and Ember
 * [Tumble](https://github.com/elfsternberg/tumble) — generalized, hyper-simple templating engine
 * [tweeeeeeeeeet](https://github.com/lucaminudel/tweeeeeeeeeet) — tweet shortener
 * [URI Template](https://github.com/grncdr/uri-template) — node.js implementation of the URI template draft standard ([RFC 6570](http://tools.ietf.org/html/rfc6570))
