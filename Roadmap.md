@@ -10,7 +10,7 @@ Roadmap
      * [ ] Switch from JSHint to ESLint ([#406](https://github.com/pegjs/pegjs/issues/406), [#407](https://github.com/pegjs/pegjs/issues/407), [#408](https://github.com/pegjs/pegjs/issues/408))
      * [ ] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
      * [ ] Switch from make to Gulp (maybe?)
-  * [ ] AMD support ([#362](https://github.com/pegjs/pegjs/issues/362))
+  * [x] AMD support ([#362](https://github.com/pegjs/pegjs/issues/362))
   * [ ] Error reporting improvements
     * [ ] Report duplicate rules as errors ([#318](https://github.com/pegjs/pegjs/issues/318))
     * [ ] Report duplicate labels as errors ([#270](https://github.com/pegjs/pegjs/issues/270))
