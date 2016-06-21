@@ -7,6 +7,7 @@ Roadmap
 **Goal:** Polish things to the 1.0.0 level (modulo performance and documentation).
 
   * [ ] Modernize project infrastructure
+     * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
      * [ ] Switch from JSHint to ESLint ([#406](https://github.com/pegjs/pegjs/issues/406), [#407](https://github.com/pegjs/pegjs/issues/407), [#408](https://github.com/pegjs/pegjs/issues/408))
      * [ ] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
      * [ ] Switch from make to Gulp (maybe?)
