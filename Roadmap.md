@@ -1,6 +1,8 @@
 Roadmap
 =======
 
+The current goal is to get to 1.0.0 as fast as possible. This mostly means polishing, cleaning up the code, rewriting the documentation, and improving performance. The matter is complicated by the fact that the JavaScript ecosystem is moving fast, resulting in a need to modernize PEG.js code and infrastructure in few areas (e.g. ES6, linting, build system, tests).
+
 0.10.0 (“Polish”)
 -----------------
 
