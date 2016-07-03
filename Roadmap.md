@@ -12,7 +12,7 @@ The current goal is to get to 1.0.0 as fast as possible. This mostly means polis
   * [ ] Error reporting improvements
     * [x] Report duplicate rules as errors ([#318](https://github.com/pegjs/pegjs/issues/318))
     * [x] Report duplicate labels as errors ([#270](https://github.com/pegjs/pegjs/issues/270))
-    * [ ] Improve error messages ([#371](https://github.com/pegjs/pegjs/issues/371))
+    * [x] Improve error messages ([#371](https://github.com/pegjs/pegjs/issues/371))
     * [ ] Fix nonsensical syntactic predicate messages ([#194](https://github.com/pegjs/pegjs/issues/194))
     * [x] Rethink quoting in user-facing messages ([#127](https://github.com/pegjs/pegjs/issues/127))
   * [ ] Make `&...` and `!...` not return any value ([#66](https://github.com/pegjs/pegjs/issues/66))
