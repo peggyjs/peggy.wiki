@@ -60,6 +60,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 * [Seneca](http://senecajs.org/) — micro-services toolkit for Node.js
 * [SIML](https://github.com/padolsey/SIML) — Simplified Markup Language, a conceptual hybrid strongly inspired by the simplicity of CSS selectors and SASS-style nesting
+* [Spec Markdown](http://leebyron.com/spec-md/) — renders Markdown with some additions into an HTML format commonly used for writing technical specification documents
 * [Spider](http://spiderlang.org/) — programming language that compiles to JavaScript
 * [SQL parser in JavaScript](https://github.com/steveyen/sqld3) — SQL parser in JavaScript
 * [sqlite-parser](https://github.com/codeschool/sqlite-parser) — JavaScript implentation of SQLite 3 query parser
