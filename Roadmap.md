@@ -8,9 +8,13 @@ The current goal is to get to 1.0.0 as fast as possible. This mostly means polis
 
 **Goal:** Improve the documentation, modernize code & infrastructure. No new features.
 
+  * [ ] Modernize code
+     * [ ] Drop IE8 support and update code accordingly ([#441](https://github.com/pegjs/pegjs/issues/441))
+     * [ ] Drop Node.js 0.10.x & 0.12.x support and update code accordingly ([#442](https://github.com/pegjs/pegjs/issues/442))
+     * [ ] Update code style ([#443](https://github.com/pegjs/pegjs/issues/443))
+     * [ ] Use ESLint to enforce code style ([#407](https://github.com/pegjs/pegjs/issues/407))
   * [ ] Improve documentation ([#42](https://github.com/pegjs/pegjs/issues/42), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
   * [ ] Modernize project infrastructure
-     * [ ] Use ESLint to enforce coding conventions ([#407](https://github.com/pegjs/pegjs/issues/407))
      * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
      * [ ] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
      * [ ] Switch from make to Gulp (maybe?)
