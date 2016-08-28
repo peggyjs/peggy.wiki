@@ -27,7 +27,9 @@ The current goal is to get to 1.0.0 as fast as possible. This mostly means polis
     * [ ] Improve AST visitor definitions ([#451](https://github.com/pegjs/pegjs/issues/451))
     * [ ] Clean-up terminology ([#375](https://github.com/pegjs/pegjs/issues/375))
     * [ ] Improve AST ([#374](https://github.com/pegjs/pegjs/issues/374))
-  * [ ] Improve documentation ([#42](https://github.com/pegjs/pegjs/issues/42), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
+  * [ ] Improve documentation
+    * [ ] Enhance documentation ([#42](https://github.com/pegjs/pegjs/issues/42)
+    * [ ] Other minor improvements ([#438](https://github.com/pegjs/pegjs/issues/438), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
 
