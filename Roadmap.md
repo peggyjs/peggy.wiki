@@ -14,9 +14,11 @@ The current goal is to get to 1.0.0 as fast as possible. This mostly means polis
      * [ ] Update code style ([#443](https://github.com/pegjs/pegjs/issues/443))
      * [ ] Use ESLint to enforce code style ([#407](https://github.com/pegjs/pegjs/issues/407))
   * [ ] Modernize infrastructure
-     * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
+     * [ ] Switch form Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
      * [ ] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
-     * [ ] Switch from make to Gulp (maybe?)
+     * [ ] Add browser-based CI ([#445](https://github.com/pegjs/pegjs/issues/445))
+     * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
+     * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
   * [ ] Improve documentation ([#42](https://github.com/pegjs/pegjs/issues/42), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
