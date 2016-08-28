@@ -19,6 +19,14 @@ The current goal is to get to 1.0.0 as fast as possible. This mostly means polis
      * [ ] Add browser-based CI ([#445](https://github.com/pegjs/pegjs/issues/445))
      * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
      * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
+  * [ ] Cleanups
+    * [ ] Improve tests ([#447](https://github.com/pegjs/pegjs/issues/447))
+    * [ ] Use a better abstraction for code generation ([#448](https://github.com/pegjs/pegjs/issues/448))
+    * [ ] Use a better abstraction for bytecode generation ([#449](https://github.com/pegjs/pegjs/issues/449))
+    * [ ] Don’t generate code in bytecode generator ([#450](https://github.com/pegjs/pegjs/issues/450))
+    * [ ] Improve AST visitor definitions ([#451](https://github.com/pegjs/pegjs/issues/451))
+    * [ ] Clean-up terminology ([#375](https://github.com/pegjs/pegjs/issues/375))
+    * [ ] Improve AST ([#374](https://github.com/pegjs/pegjs/issues/374))
   * [ ] Improve documentation ([#42](https://github.com/pegjs/pegjs/issues/42), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
