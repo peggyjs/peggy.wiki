@@ -16,5 +16,6 @@ PEG.js itself contains some useful grammars as examples:
 * [CSS](https://github.com/dmajda/pegjs/blob/master/examples/css.pegjs)
 * [JavaScript](https://github.com/dmajda/pegjs/blob/master/examples/javascript.pegjs)
 
-## Domain-specific grammars
-* [BerTLV](https://bitbucket.org/Mingun/peg-grammars/raw/tip/BerTLV.pegjs) -- parser for [BER](https://en.wikipedia.org/wiki/Basic_Encoding_Rules)-encoded [TLV](https://en.wikipedia.org/wiki/Type-length-value) structures, widely used in telecommunication and financial spheres
+## Domain-Specific Grammars
+
+* [BerTLV](https://bitbucket.org/Mingun/peg-grammars/raw/tip/BerTLV.pegjs) — parser for [BER](https://en.wikipedia.org/wiki/Basic_Encoding_Rules)-encoded [TLV](https://en.wikipedia.org/wiki/Type-length-value) structures, widely used in telecommunication and financial spheres
