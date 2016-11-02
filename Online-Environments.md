@@ -2,6 +2,6 @@ This is a list of online environments that help with authoring PEG.js parsers or
 
 * [Hyperglot](http://tmcnab.github.io/Hyperglot/) — language experimentation platform
 * [PEG.js – Grammar Editor](http://peg.arcanis.fr/) — alternative PEG.js grammar editor
-* [Codepen made in 5 minutes](http://codepen.io/anon/pen/xRKXqz?editors=1012) — enables you to resize the the windows the grammar/console windows and verify your grammar against multiple inputs.
+* [Codepen made in 5 minutes](http://codepen.io/anon/pen/xRKXqz?editors=1012) — enables you to resize the the windows the grammar/console windows and verify your grammar against multiple inputs since grammar is specified in the HTML whereas input/check is done in JS window.
             
 
