@@ -49,6 +49,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Objc2Swift.js](http://okaxaki.github.io/objc2swift/) — Objective-C to Swift converter written in Javascript
 * [odata-parser](https://github.com/qraftlabs/node-odata-parser) — OData query string parser for node.js based on PEG.js
 * [Parsoid](https://www.mediawiki.org/wiki/Parsoid) — converts back and forth between wikitext and HTML/XML DOM with RDFa.
+* [pascaljs](https://github.com/vidstige/pascaljs) — simple Pascal to JavaScript compiler
 * [pegram](https://github.com/robinouu/pegram) — attempt to develop human phrase recognitions using PEG grammar knowledge bases
 * [Pitchography](http://2011.nodeknockout.com/teams/kibu) — easy to use presentation making tool, which outputs stunning, high quality motion typography-style presentations in a blink of an eye
 * [procstreams](https://github.com/polotek/procstreams/tree/cmd-parser) — module to facilitate shell scripting in node
