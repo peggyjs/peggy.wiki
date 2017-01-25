@@ -5,5 +5,5 @@ This is a list of plugins that extend or modify PEG.js features. Feel free to ex
 * [pegcoffee](https://github.com/ttilley/pegcoffee) — CoffeeScript plugin for the post-0.7 plugin API
 * [PEGjs Coffee Plugin](https://github.com/Dignifiedquire/pegjs-coffee-plugin) — use CoffeeScript in actions
 * [PEGjs override action](https://github.com/andreineculau/pegjs-override-action) — add/overwrite actions for specific rules and build mutiple parsers using the same PEG source
-* [pegjs-brunch](https://www.npmjs.com/package/pegjs-brunch) - adds PEG.js parser generation to Brunch
+* [pegjs-brunch](https://github.com/caleb531/pegjs-brunch) - adds PEG.js parser generation to Brunch
 * [PHP PEG.js](https://github.com/Nordth/php-pegjs) — php code generation target for PEG.js
