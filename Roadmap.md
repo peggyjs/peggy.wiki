@@ -1,8 +1,6 @@
 Roadmap
 =======
 
-The current goal is to get to 1.0.0 as fast as possible. This mostly means polishing, cleaning up the code, rewriting the documentation, and improving performance. The matter is complicated by the fact that the JavaScript ecosystem is moving fast, resulting in a need to modernize PEG.js code and infrastructure in few areas (e.g. ES6, linting, build system, tests).
-
 0.11.0 (“Document & Modernize”)
 -------------------------------
 
@@ -14,9 +12,8 @@ The current goal is to get to 1.0.0 as fast as possible. This mostly means polis
      * [x] Update code style ([#443](https://github.com/pegjs/pegjs/issues/443))
      * [x] Use ESLint to enforce code style ([#407](https://github.com/pegjs/pegjs/issues/407))
   * [ ] Modernize infrastructure
-     * [ ] Switch form Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
+     * [x] Switch form Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
      * [x] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
-     * [ ] Add browser-based CI ([#445](https://github.com/pegjs/pegjs/issues/445))
      * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
      * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
   * [ ] Cleanups
