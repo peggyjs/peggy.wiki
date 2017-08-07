@@ -16,7 +16,7 @@ Roadmap
      * [x] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
      * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
      * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
-  * [ ] Cleanups
+  * [ ] Cleanups and enhancements
     * [ ] Improve tests ([#447](https://github.com/pegjs/pegjs/issues/447))
     * [ ] Use a better abstraction for code generation ([#448](https://github.com/pegjs/pegjs/issues/448))
     * [ ] Use a better abstraction for bytecode generation ([#449](https://github.com/pegjs/pegjs/issues/449))
@@ -24,6 +24,7 @@ Roadmap
     * [ ] Improve AST visitor definitions ([#451](https://github.com/pegjs/pegjs/issues/451))
     * [ ] Clean-up terminology ([#375](https://github.com/pegjs/pegjs/issues/375))
     * [ ] Improve AST ([#374](https://github.com/pegjs/pegjs/issues/374))
+    * [ ] Optional Infinite Loop Detection ([#!topic/pegjs/2AwciOPgneA](https://groups.google.com/forum/#!topic/pegjs/2AwciOPgneA))
   * [ ] Improve documentation
     * [ ] Enhance documentation ([#42](https://github.com/pegjs/pegjs/issues/42))
     * [ ] Other minor improvements ([#438](https://github.com/pegjs/pegjs/issues/438), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
@@ -33,11 +34,11 @@ Roadmap
 1.0.0 (“Gold”)
 --------------
 
-**Goal:** Improve PEG.js parser performance significantly, create new website, release the first officially stable version of PEG.js. No new features.
+**Goal:** Improve PEG.js parser performance significantly, create new website, release the first officially stable version of PEG.js. No new features, apart from multi grammar support, via file paths and globs.
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0)
 
-1.1.0 (“Syntax Sugar”)
+Post-1.0.0 (“Future”)
 ----------------------
 
-**Goal:** Add small features and grammar syntax that don’t break compatibility with 1.0.0.
+**Goal:** A rewrite of PEG.js, not only the library but also the development toolchain.
