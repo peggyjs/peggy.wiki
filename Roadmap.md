@@ -2,7 +2,7 @@
 
 ## 0.11.0
 
-**Goal:** Improve the documentation, modernize code & infrastructure. No new features.
+**Goal:** Improve the documentation, modernize code & infrastructure.
 
   * [x] Modernize code
 
@@ -16,29 +16,36 @@
      * [x] Switch form Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
      * [x] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
      * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
+     * [x] Rewrite `bin/pegjs` ([#429](https://github.com/pegjs/pegjs/issues/429))
 
-  * [ ] Cleanups and enhancements
+  * [ ] Cleanup
 
     * [ ] Improve tests ([#447](https://github.com/pegjs/pegjs/issues/447))
     * [ ] Use a better abstraction for code generation ([#448](https://github.com/pegjs/pegjs/issues/448))
     * [ ] Use a better abstraction for bytecode generation ([#449](https://github.com/pegjs/pegjs/issues/449))
     * [ ] Don’t generate code in bytecode generator ([#450](https://github.com/pegjs/pegjs/issues/450))
     * [ ] Improve AST visitor definitions ([#451](https://github.com/pegjs/pegjs/issues/451))
-    * [ ] Improve AST ([#374](https://github.com/pegjs/pegjs/issues/374))
+
+  * [ ] Enhancements
+
     * [ ] Optional Infinite Loop Detection ([#!topic/pegjs/2AwciOPgneA](https://groups.google.com/forum/#!topic/pegjs/2AwciOPgneA))
+    * [ ] Multi grammar support + multiple parser generation (Stage 1 of [#523](https://github.com/pegjs/pegjs/issues/523))
 
   * [ ] Improve documentation
+
     * [ ] Enhance documentation ([#42](https://github.com/pegjs/pegjs/issues/42))
-    * [ ] Other minor improvements ([#438](https://github.com/pegjs/pegjs/issues/438), [#248](https://github.com/pegjs/pegjs/issues/248), [#368](https://github.com/pegjs/pegjs/issues/368))
+    * [x] Other minor improvements ([#438](https://github.com/pegjs/pegjs/issues/438), [#368](https://github.com/pegjs/pegjs/issues/368))
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.11.0)
 
 ## 1.0.0
 
-**Goal:** Improve PEG.js parser performance significantly, create new website, release the first officially stable version of PEG.js. No new features, apart from multi grammar support, via file paths and globs.
+**Goal:** Improve PEG.js parser performance significantly, create new website, release the first officially stable version of PEG.js.
 
+   * [ ] Improve AST ([#374](https://github.com/pegjs/pegjs/issues/374))
    * [ ] Clean-up terminology ([#375](https://github.com/pegjs/pegjs/issues/375))
    * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
+   * [ ] Document best practices for writing PEG.js grammars [#248](https://github.com/pegjs/pegjs/issues/248)
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0)
 
