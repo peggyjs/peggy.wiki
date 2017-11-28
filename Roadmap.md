@@ -52,3 +52,18 @@
 ## Post-1.0.0
 
 **Goal:** A rewrite of PEG.js, not only the library but also the development toolchain.
+
+   * [ ] Change this repository project into a monorepo using Lerna
+
+      * [ ] `@pegjs/util` common code shared across the PEG.js packages
+      * [ ] `@pegjs/language` ast classes, opcodes, basic code writer and error classes
+      * [ ] `@pegjs/parser`
+      * [ ] `@pegjs/linter` basic linter based on ESLint and report passes
+      * [ ] `@pegjs/javascript` a ES5/ES2015 code generator for the PEG.js compiler
+      * [ ] `@pegjs/compiler` 
+      * [ ] `@pegjs/core` the main api library
+      * [ ] `@pegjs/cli` https://en.wikipedia.org/wiki/Command-line_interface
+      * [ ] `@pegjs/repl` https://en.wikipedia.org/wiki/Read–eval–print_loop
+      * [ ] `@pegjs/test-*` a set of packages to simplify testing PEG.js and similar tools
+
+   * [ ] Rewrite the plugin system
