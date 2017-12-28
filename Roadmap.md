@@ -11,11 +11,10 @@
      * [x] Update code style ([#443](https://github.com/pegjs/pegjs/issues/443))
      * [x] Use ESLint to enforce code style ([#407](https://github.com/pegjs/pegjs/issues/407))
 
-  * [ ] Modernize infrastructure
+  * [x] Modernize infrastructure
 
      * [x] Switch form Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
      * [x] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
-     * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
      * [x] Rewrite `bin/pegjs` ([#429](https://github.com/pegjs/pegjs/issues/429))
 
   * [ ] Cleanup
@@ -45,6 +44,7 @@
    * [ ] Improve AST ([#374](https://github.com/pegjs/pegjs/issues/374))
    * [ ] Clean-up terminology ([#375](https://github.com/pegjs/pegjs/issues/375))
    * [ ] Rewrite `bin/pegjs` using a command-line option parsing library ([#429](https://github.com/pegjs/pegjs/issues/429))
+   * [ ] Replace or split the benchmarking framework ([#446](https://github.com/pegjs/pegjs/issues/446))
    * [ ] Document best practices for writing PEG.js grammars [#248](https://github.com/pegjs/pegjs/issues/248)
 
 [List of all issues](https://github.com/pegjs/pegjs/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0.0)
