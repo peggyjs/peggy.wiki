@@ -13,7 +13,7 @@
 
   * [x] Modernize infrastructure
 
-     * [x] Switch form Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
+     * [x] Switch from Make to Gulp ([#444](https://github.com/pegjs/pegjs/issues/444))
      * [x] Switch from Jasmine to Mocha/Chai ([#409](https://github.com/pegjs/pegjs/issues/409))
      * [x] Rewrite `bin/pegjs` ([#429](https://github.com/pegjs/pegjs/issues/429))
 
