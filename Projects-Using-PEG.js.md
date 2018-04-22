@@ -36,6 +36,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [KATT](https://github.com/klarna/katt-js) — KATT (Klarna API Testing Tool) is an HTTP-based testing tool for Node
 * [L7](https://github.com/wombleton/L7) — simple HL7 query language
 * [lisp.js](https://github.com/devijvers/lisp.js) — Lisp for node.js
+* [Match-Toy](https://match-toy.github.io/) — Pattern matching library for javascript that uses a DSL built with PEG grammar.
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
 * [meg.js](https://github.com/sebald/meg) — parsing expression parser for HTML and Markdown
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
