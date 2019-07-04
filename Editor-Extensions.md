@@ -5,3 +5,4 @@ This is a list of extensions for editors/IDEs that help with authoring PEG.js pa
 * [TextMate/Sublime Text 2 bundle](https://github.com/alexstrat/PEGjs.tmbundle)
 * [Another TextMate/Sublime Text 2 bundle](https://github.com/telyn/Sublime-PEGjs)
 * [Ace Editor PEG.js mode](https://github.com/kwesibrunee/ace) ([demo](http://www.cablemo.net/pegjsaceeditor/editor.html))
+* Syntax highlighting for Visual Studio Code: [PEG.js Syntax](https://marketplace.visualstudio.com/items?itemName=futagozaryuu.pegjs-syntax) or [PEG.js Language](https://marketplace.visualstudio.com/items?itemName=SirTobi.pegjs-language). Basic language support, Go to Definition and others, for Visual Studio Code: [PEG.js](https://marketplace.visualstudio.com/items?itemName=tamuratak.vscode-pegjs).
