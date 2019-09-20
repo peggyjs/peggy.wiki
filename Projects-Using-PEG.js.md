@@ -29,6 +29,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [ist.js](http://njoyard.github.com/ist/) — templating library with a syntax close to CSS selectors
 * [itemizr.js](https://github.com/platzhaltr/itemizr.js) — JavaScript library to parse line items on receipts in a natural way
 * [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
+* [jsdoctypeparser](https://JSDocTypeParser.GitHub.io) — JSDoc type parser, used by [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc)
 * [jsjavaparser](http://mazko.github.io/jsjavaparser) — Java parser
 * [jsonic](https://github.com/rjrodger/jsonic) — JSON parser that isn't strict
 * [JsSIP](http://jssip.net) — the JavaScript SIP library
