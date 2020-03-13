@@ -20,6 +20,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [emoji-lang](https://github.com/cameronhunter/emoji-lang) — parse emoji from strings
 * [ESQuery](https://github.com/jrfeenst/esquery) — CSS selector based querying of javascript ASTs
 * [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
+* [formulon](https://github.com/leifg/formulon) - Parser for Salesforce Formula language
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
 * [god.js](https://github.com/nasser/god.js) — New Gods Through Computer Science for Art Hack Day 2013
 * [grow.js](https://github.com/mnmldave/grow) — basic JavaScript L-system implementation
