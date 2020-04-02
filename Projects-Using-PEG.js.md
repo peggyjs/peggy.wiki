@@ -42,6 +42,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Match-Toy](https://match-toy.github.io/) — Pattern matching library for javascript that uses a DSL built with PEG grammar.
 * [Markdown parser with PegJS](https://github.com/shamansir/mdown-parse-pegjs) — Markdown parser written in JavaScript, generated with PEG grammar
 * [meg.js](https://github.com/sebald/meg) — parsing expression parser for HTML and Markdown
+* [metslesliens](https://git.en-root.org/Seb35/metslesliens) — Recognise expressions linking to other articles in French laws (e.g. "article 1er du code civil")
 * [MessageFormat](https://github.com/SlexAxton/messageformat.js) — mechanism for handling both pluralization and gender in your applications
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy) — interactive, SSL-capable man-in-the-middle proxy for HTTP with a console interface
 * [mscgen_js](https://github.com/sverweij/mscgen_js/) — turns [mscgen](http://www.mcternan.me.uk/mscgen/)  chart descriptions into sequence charts 
