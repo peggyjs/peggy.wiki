@@ -17,6 +17,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [dagre](https://github.com/cpettitt/dagre) — JavaScript library that makes it easy to lay out directed graphs on the client-side
 * [DefinitionHeadder parser](https://github.com/vvakame/definition-header-parser) — parser of TypeScript definition headers
 * [Design-By-Canvas](https://github.com/sergi/Design-By-Canvas) — DBN to JavaScript parser and interpreter
+* [Djit](https://github.com/elis/djit) — Spreadsheet Engine in Javascript
 * [emoji-lang](https://github.com/cameronhunter/emoji-lang) — parse emoji from strings
 * [ESQuery](https://github.com/jrfeenst/esquery) — CSS selector based querying of javascript ASTs
 * [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
