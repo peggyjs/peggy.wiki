@@ -33,6 +33,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [Javascript Formatter](https://github.com/kassens/javascript-formatter/) — JavaScript formatter based on a PEG
 * [jsdoctypeparser](https://JSDocTypeParser.GitHub.io) — JSDoc type parser, used by [eslint-plugin-jsdoc](https://github.com/gajus/eslint-plugin-jsdoc)
 * [jsjavaparser](http://mazko.github.io/jsjavaparser) — Java parser
+* [json-path-comparison](https://github.com/cburgmer/json-path-comparison) - JSONPath selector parser
 * [jsonic](https://github.com/rjrodger/jsonic) — JSON parser that isn't strict
 * [JsSIP](http://jssip.net) — the JavaScript SIP library
 * [Jtalk](http://nicolaspetton.github.com/jtalk/) —  implementation of the Smalltalk language that runs on top of the JavaScript runtime
