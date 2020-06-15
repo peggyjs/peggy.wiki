@@ -2,6 +2,8 @@ This is a list of known projects built using PEG.js. Feel free to extend it if y
 
 See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/browse/depended/pegjs).
 
+See also the list of forks at the end of this page.
+
 * [Alloy](https://github.com/appcelerator/alloy) — new application framework by [Appcelerator](http://www.appcelerator.com) for [Titanium](http://www.appcelerator.com/platform)
 * [API PEGjs](https://github.com/andreineculau/api-pegjs) — collection of PEG parsers for HTTP, API and related syntaxes
 * [api-shotgun](https://github.com/roman-neuhauser/api-shotgun) — shotgun testing tool for web APIs
@@ -86,3 +88,7 @@ See also the list of [npm packages dependent on `pegjs`](https://www.npmjs.com/b
 * [XPathJS](https://github.com/andrejpavlovic/xpathjs) — pure JavaScript implementation of [XPath 1.0](http://www.w3.org/TR/xpath/) and [DOM Level 3 XPath](http://www.w3.org/TR/DOM-Level-3-XPath/) specifications
 * [zonefile-parser](https://github.com/tableflip/zonefile-parser) — zonefile DNS configuration parser
 * [Zotero: Better Bib(La)Tex](https://github.com/ReichenHack/zotero-better-bibtex/) — extension that aims to make Zotero effective for LaTeX holdouts
+
+### Forks
+
+* [WikiPEG](https://gerrit.wikimedia.org/r/plugins/gitiles/wikipeg/) - fork of PEG.js between v0.8.0 and v0.9.0, used in Parsoid, a parser for wikitext/Wikipedia - it generates parsers both in JavaScript and PHP
