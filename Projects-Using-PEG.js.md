@@ -8,6 +8,7 @@ See also the list of forks at the end of this page.
 * [API PEGjs](https://github.com/andreineculau/api-pegjs) — collection of PEG parsers for HTTP, API and related syntaxes
 * [api-shotgun](https://github.com/roman-neuhauser/api-shotgun) — shotgun testing tool for web APIs
 * [Apiary Blueprint Parser](https://github.com/apiaryio/blueprint-parser) — JavaScript parser of Apiary API blueprints
+* [AskQL](https://github.com/xFAANG/askql) - AskQL is a new Turing-complete query and programming language, which allows faster and easier communication with servers
 * [Blade](https://github.com/bminer/node-blade) — HTML Template Compiler, inspired by Jade & Haml
 * [Blend4Web](https://www.blend4web.com/en/) — tool for interactive 3D visualization on the internet
 * [Bluemold](https://github.com/jweir/Bluemold) — JavaScript template engine based on jQuery Template syntax
