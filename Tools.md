@@ -6,3 +6,4 @@ This is a list of tools that make work with PEG.js easier. Feel free to extend i
 * [pegjs-backtrace](https://github.com/okaxaki/pegjs-backtrace) — tracer module for PEG.js which generates a visual backtrace tree when the parser fails
 * [pegjs-strip](https://github.com/okaxaki/pegjs-strip) — utility for removing Javascript code fragments from the specified PEG.js grammar file
 * [rollup-plugin-pegjs](https://github.com/cameronhunter/rollup-plugin-pegjs) — Rollup plugin to import a grammar as a parser directly in the code
+
