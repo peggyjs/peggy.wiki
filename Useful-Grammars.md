@@ -10,8 +10,8 @@ The [core-pegjs](https://github.com/for-GET/core-pegjs) project provides a colle
 
 ## PEG.js Example Grammars
 
-PEG.js itself contains some useful grammars as examples:
+Peggy itself contains some useful grammars as examples:
 
-* [JSON](https://github.com/dmajda/pegjs/blob/master/examples/json.pegjs)
-* [CSS](https://github.com/dmajda/pegjs/blob/master/examples/css.pegjs)
-* [JavaScript](https://github.com/dmajda/pegjs/blob/master/examples/javascript.pegjs)
+* [JSON](https://github.com/peggyjs/peggy/blob/master/examples/json.pegjs)
+* [CSS](https://github.com/peggyjs/peggy/blob/master/examples/css.pegjs)
+* [JavaScript](https://github.com/peggyjs/peggy/blob/master/examples/javascript.pegjs)
