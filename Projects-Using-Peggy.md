@@ -26,6 +26,7 @@ See also the list of forks at the end of this page.
 * [Djit](https://github.com/elis/djit) — Spreadsheet Engine in Javascript
 * [emoji-lang](https://github.com/cameronhunter/emoji-lang) — parse emoji from strings
 * [ESQuery](https://github.com/jrfeenst/esquery) — CSS selector based querying of javascript ASTs
+* [Gaiman](https://gaiman.js.org/) — a minimalist programming language whose main purpose is to help create Text Adventure Games. It can also be used to create any interactive CLI applications (Web Based Terminal applications). It supports browser-based CLI applications and in the future also native command line.
 * [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
 * [formulon](https://github.com/leifg/formulon) - Parser for Salesforce Formula language
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
