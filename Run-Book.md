@@ -26,8 +26,9 @@ This should be updated frequently.
 
 ## Release
 
+Create release issue, copy this list into it:
+
 ```markdown
-- [] Create release issue, copy this list into it
 - [] Checkbox per open issue
 - [] Update dependencies with `ncu -u` https://github.com/raineorshine/npm-check-updates
 - [] Update version number in package.json.  
