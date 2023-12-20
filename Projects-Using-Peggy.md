@@ -26,14 +26,15 @@ See also the list of forks at the end of this page.
 * [Djit](https://github.com/elis/djit) — Spreadsheet Engine in Javascript
 * [emoji-lang](https://github.com/cameronhunter/emoji-lang) — parse emoji from strings
 * [ESQuery](https://github.com/jrfeenst/esquery) — CSS selector based querying of javascript ASTs
-* [Gaiman](https://gaiman.js.org/) — a minimalist programming language whose main purpose is to help create Text Adventure Games. It can also be used to create any interactive CLI applications (Web Based Terminal applications). It supports browser-based CLI applications and in the future also native command line.
-* [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
 * [formulon](https://github.com/leifg/formulon) - Parser for Salesforce Formula language
 * [FRISCjs](https://github.com/izuzak/FRISCjs) — RISC processor simulator in JavaScript
+* [FuncSug](https://github.com/cl4cnam/funcSug) — programming language to avoid "callback hell" thanks to additional control flow instructions (structured concurrency), to allow programming GUI like in console and to enable task cancellation 
+* [Gaiman](https://gaiman.js.org/) — a minimalist programming language whose main purpose is to help create Text Adventure Games. It can also be used to create any interactive CLI applications (Web Based Terminal applications). It supports browser-based CLI applications and in the future also native command line.
 * [GIFT-grammar-PEG.js](https://github.com/fuhrmanator/GIFT-grammar-PEG.js) - grammar to parse GIFT (Moodle question) format to facilitate reuse of GIFT in other environments.
 * [GIFT Quiz editor](https://gsuite.google.com/marketplace/app/gift_quiz_editor/1038395345285) Add-on to Google Forms that converts GIFT questions to Google quiz questions (using the GIFT-grammar-PEG.js project).
 * [GIFT Language Pack](https://marketplace.visualstudio.com/items?itemName=ethan-ou.vscode-gift-pack) - VSCode extension based on the GIFT-grammar-PEG.js project. 
 * [god.js](https://github.com/nasser/god.js) — New Gods Through Computer Science for Art Hack Day 2013
+* [Grid Style Sheets](https://github.com/the-gss) — reimagines CSS layout & replaces the browser’s layout engine with one that harnesses the Cassowary Constraint Solver — the same algorithm Apple uses to compute native layout
 * [grow.js](https://github.com/mnmldave/grow) — basic JavaScript L-system implementation
 * [html-tag-validator](https://github.com/codeschool/htmlTagValidator) — PEG.js implementation of HTML tag validator
 * [inertia](https://github.com/honza/inertia) — LISP to Javascript compiler
