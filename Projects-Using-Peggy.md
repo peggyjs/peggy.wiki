@@ -74,7 +74,7 @@ See also the list of forks at the end of this page.
 * [promiseLand](http://www.promise-land.org/) — very promising language
 * [protobuf.pegjs](http://yyfrankyy.github.com/protobuf.pegjs/) — protobuf parser in PEG.js
 * [ql.io](http://ql.io/) — declarative, data-retrieval and aggregation gateway for quickly consuming HTTP APIs
-* [Radium](https://github.com/RadiumLang/radium) — smooth programming language that compiles to pretty JavaScript
+* [Radium](https://github.com/Radium-Lang/radium) — smooth programming language that compiles to pretty JavaScript
 * [RazorJS](https://github.com/rkusa/razorjs) — experimental [Razor](http://razorengine.codeplex.com/)-like [PEG.js](https://github.com/dmajda/pegjs) template parser for Node.js
 * [Rhizome ](https://npmjs.org/package/rhizome) — connect/express middleware for dispatching requests to a hierarchy of resources, using a grammar to describe the structure of the url hierarchy
 * [Seneca](http://senecajs.org/) — micro-services toolkit for Node.js
